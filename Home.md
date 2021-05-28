@@ -9,3 +9,6 @@ Each directory of this repository will be a different site. For instance, the fi
 
 # List of directories : 
 * 01 - One page bootstrap - https://www.w3schools.com/bootstrap/trybs_theme_me_complete.htm
+* 02 - Three pages web site Flask + Bootstrap - how to make a several page website with Bootstrap and Flask (not the optimal solution, find what can be optimized!)
+* 03 - N pages website with Flask, Bootstrap and Jinja - this version is an improvement of the code in the second directory. 
+* 04 - _I don't know yet what it will contain...._
